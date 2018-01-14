@@ -1,0 +1,1 @@
+Just another wiki page contents
